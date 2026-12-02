@@ -2,6 +2,4 @@
 
 # Sell Ice to a Penguin in One Line
 
-Entry for the make.fun bounty "Sell Ice to a Penguin in One Line". The program writes one pitch line (137 characters) to `/output/entry.txt`.
-
-Line: "This isn't ice. It's a limited-edition iceberg starter kit — one cube, and suddenly your puddle is prime real estate with a waiting list."
+A make.fun bounty entry. The program writes a single pitch line of 137 characters to `/output/entry.txt` — a penguin being sold an iceberg starter kit.
